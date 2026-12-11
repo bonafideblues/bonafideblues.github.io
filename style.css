@@ -1,0 +1,173 @@
+
+/*please note there are suome sections empty. I wanted to make the code buildable so I could continue
+working on my website over break*/
+
+/* BODY */
+body{
+
+  background-color: #D2E1E9;
+
+}
+
+/* HEADING 1 */
+h1 {
+  color: #004794;
+  text-align: center;
+}
+
+/* PARAGRAPH */
+p {
+  color: #004794;
+  font-size: 12pt;
+}
+
+/* LINKIES */
+a {
+
+ color: #004794;
+
+}
+
+.image_description {
+  font-style: italic;
+  font-size: 10pt;
+}
+
+#Project_Description {
+  text-align: center;
+  color: #0059B8;
+}
+
+/*//////////////////////*/
+
+/* HOME PAGE */
+
+/*//////////////////////*/
+
+
+/* navigation menu */
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap; /* makes nav memu flexible to screen size */
+  justify-content: center;
+  gap: 2rem; /* spacing between links */
+}
+
+.nav-menu a:hover {
+color:lightpink;
+}
+
+
+
+/* home page image(s) */
+.home-img {
+  display: block;
+  margin-inline: auto; /* Centers horizontally*/
+  max-width: 100%; /*makes image size dynamic to viewing screen size*/
+  height: auto; /*keeps OG aspect ratio as it scales*/
+}
+
+/*//////////////////////*/
+
+/* PROJECT 1 ~ MAKEOVER MANIA */
+
+/*//////////////////////*/
+
+
+/*//////////////////////*/
+
+/* PROJECT 2 ~ BLAHHH */
+
+/*//////////////////////*/
+
+#BLAHHH_p5Sketch {
+  display: flex;
+  justify-content: center;
+}
+
+#BLAHHH_instructions{
+  text-align: center;
+  margin-top: 20px;
+  font-size: 10pt;
+}
+
+#Project_2_Description {
+  text-align: center;
+  color: #0059B8;
+}
+
+/*//////////////////////*/
+
+/* PROJECT 3 ~ APOTS */
+
+/*//////////////////////*/
+
+/*//////////////////////*/
+
+/* PROJECT 4 ~ TV OFF */
+
+/*//////////////////////*/
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;   /* wraps to a new row if they don't fit */
+  gap: 10px;
+}
+
+.gallery figure {
+  margin: 0;
+  flex: 1 1 150px;   /* grow, shrink, minimum width before wrapping */
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#Project_4_Description {
+  text-align: center;
+  color: #0059B8;
+}
+
+/*//////////////////////*/
+
+/* PROJECT 5 ~ SNOT SERIES */
+
+/*//////////////////////*/
+
+/*claude helped me figure out how to do a grid*/
+
+.grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 300px));
+  gap: 15px;
+  justify-content: center;
+}
+
+.grid figure {
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#Project_5_Description {
+  text-align: center;
+  color: #0059B8;
+}
+
+/*//////////////////////*/
+
+/* ABOUT  */
+
+/*//////////////////////*/
+
